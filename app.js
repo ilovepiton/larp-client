@@ -67,12 +67,13 @@ window.addEventListener('resize', resizeCanvas); resizeCanvas(); requestAnimatio
 const platformLabels={macos:'macOS',windows:'Windows',linux:'Linux'};
 const instructions={macos:'Unzip and open LARP Client Installer.app.',windows:'Unzip and open Install Windows.exe.',linux:'Unzip, then run: bash install-linux.sh'};
 let manifest,controller,readyArchive;
-async function release(){
- if(manifest)return manifest;
- const response=await fetch('release.json',{cache:'no-cache'});
+async function release(force=false){
+ if(manifest&&!force)return manifest;
+ const response=await fetch('release.json',{cache:'no-cache',signal:controller?.signal});
  if(!response.ok)throw new Error('Download unavailable. Please try again.');
  const data=await response.json();
  if(!Array.isArray(data.parts)||!data.parts.length||data.parts.some(p=>!/^downloads\/larp-shared-\d{3}\.part$/.test(p.url)||!/^[a-f0-9]{64}$/.test(p.sha256)||!Number.isSafeInteger(p.bytes)||p.bytes<=0)||data.parts.reduce((n,p)=>n+p.bytes,0)!==data.bytes)throw new Error('Invalid download bundle.');
+ if(manifest&&manifest.sha256!==data.sha256)readyArchive=undefined;
  manifest=data;document.querySelector('#release-size').textContent=Math.ceil(data.bytes/1024/1024)+' MB';return data;
 }
 release().catch(()=>{document.querySelector('#release-size').textContent='Complete bundle';});
@@ -85,12 +86,12 @@ for(const button of buttons)button.addEventListener('click',async()=>{
  status.classList.remove('error');status.textContent='Preparing your download…';
  const progress=document.querySelector('#download-progress'),meter=document.querySelector('#progress');meter.value=0;
  try{
-  const data=await release();
+  const data=await release(true);
   if(!readyArchive){
-   progress.hidden=false;status.textContent='Keep this tab open while the bundle downloads.';
+   progress.hidden=false;document.querySelector('#cancel-download').hidden=false;status.textContent='Keep this tab open while the bundle downloads.';
    const blobs=[];let loaded=0;
    for(const part of data.parts){
-    const response=await fetch(part.url,{signal:controller.signal});if(!response.ok)throw new Error('Download interrupted. Please try again.');
+    const response=await fetch(part.url+'?sha256='+part.sha256,{signal:controller.signal,cache:'no-store'});if(!response.ok)throw new Error('Download interrupted. Please try again.');
     const chunks=[];let partBytes=0;const reader=response.body.getReader();
     while(true){const {done,value}=await reader.read();if(done)break;chunks.push(value);partBytes+=value.byteLength;
      if(partBytes>part.bytes){await reader.cancel();throw new Error('File verification failed. Please try again.');}
