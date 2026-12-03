@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" fill="#fff" shape-rendering="geometricPrecision">
+  <title>LARP Client</title>
+  <!-- Straight vector outlines of the original six-part LARP mark. -->
+  <path d="M5 16H33L35.8 21H12.4L15.2 25.8L12.6 30.2Z"/>
+  <path d="M19.3 23H24.5L12.4 43.5H18L20.6 48H5Z"/>
+  <path d="M32 1.5L46.2 26L43.6 30.5L32 10.4L29.5 14.8H24.3Z"/>
+  <path d="M20.5 34L32 54L34.5 49.7H39.6L32 63L17.9 38.6Z"/>
+  <path d="M51.2 34.8L59 48H30.6L28 43.5H51.1L48.4 39Z"/>
+  <path d="M43.7 16H59L44.9 40.5H39.7L51.3 20.5H46.3Z"/>
+</svg>
