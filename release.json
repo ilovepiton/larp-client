@@ -1,93 +1,93 @@
 {
-  "version": "2.2.6-local.5",
+  "version": "2.2.6-local.6",
   "filename": "LARP-Client-Setup.zip",
   "filenames": {
     "macos": "LARP-Client-macOS.zip",
     "windows": "LARP-Client-Windows.zip",
     "linux": "LARP-Client-Linux.zip"
   },
-  "bytes": 252081458,
-  "sha256": "fc21b9496d7f29be6bd6f941411afdf976d8f93b571fda8ebecfaae2598aee63",
+  "bytes": 252095328,
+  "sha256": "c8444a431a38a7137fc61e3f5275b60c7be0476f1feda372ae5d03dd569a7a7a",
   "parts": [
     {
       "url": "downloads/larp-shared-000.part",
       "bytes": 16777216,
-      "sha256": "895e503f52d1bcc70912a463c350dbcd35eae7adbc92f872851bdb9ee836e553"
+      "sha256": "2cb08a0e41333a663362d7deb83919e100262d3ef04444b1022025bcd4bfcc8f"
     },
     {
       "url": "downloads/larp-shared-001.part",
       "bytes": 16777216,
-      "sha256": "e7664d59c8c685209603951044dcdbd6d0cb595b6768096a74f3d7512edfb69c"
+      "sha256": "1c164faed7714568abcef4554ce4ae7c1a2d2a622738728336a823599b5d4df7"
     },
     {
       "url": "downloads/larp-shared-002.part",
       "bytes": 16777216,
-      "sha256": "3ce48ff38a69f19c7faae85701cb566e0012511127be0a39e89383f018cf6863"
+      "sha256": "decdd6493b3c34cb1fc129d93741f7d0629e7ec9c4a4acef3b192f1cdeac51df"
     },
     {
       "url": "downloads/larp-shared-003.part",
       "bytes": 16777216,
-      "sha256": "e765ba12bfb9de8a7094e6253a47aebba1a5ff5e4832065adcfa577c9704458f"
+      "sha256": "f566809ce4c89cacd17221450b0c0d602774a840abfc773b692a5a4946abc611"
     },
     {
       "url": "downloads/larp-shared-004.part",
       "bytes": 16777216,
-      "sha256": "d9028a47f4592e6102487cf2b1061ccd6d501e1f1e5d4e8cb50be02a5e13a39e"
+      "sha256": "80bae0063c3b1bd0d30eba2a52b7696503a5807d4c44a48739b9ab46520f1a15"
     },
     {
       "url": "downloads/larp-shared-005.part",
       "bytes": 16777216,
-      "sha256": "19c0b0fc3ce63023ab5bd5fabf424cdbafc9faae768a65b96c07ab9067e8c745"
+      "sha256": "ad53cf3b35be93479abefe4848864ed8eaf4e01157c449b733dedd74c2dc5920"
     },
     {
       "url": "downloads/larp-shared-006.part",
       "bytes": 16777216,
-      "sha256": "50473dcc40503cde202c2c9628b26aa47e09dc070e1a8bd0fd674c532c0d3d01"
+      "sha256": "9a174f41f1bfeefadc604eeba6978e69371b10694525ca5d0a249eea854df835"
     },
     {
       "url": "downloads/larp-shared-007.part",
       "bytes": 16777216,
-      "sha256": "00e4bafe3ca6b9acda3d3f99876e3539eefa88cec02c1f7c90b829f58337cd29"
+      "sha256": "756ed40cee1294f4cb21114731f9b808e56159b417d3c8e3f2e057a3f6103a0f"
     },
     {
       "url": "downloads/larp-shared-008.part",
       "bytes": 16777216,
-      "sha256": "2ff911fcdd669e431fe32f68f128ac68b80c8038d88f22fd668d1ba85f1fe03f"
+      "sha256": "aacf295c1a2c7fb6331e962a464fb09594b35b61bafda6159ffa476ae2e46d15"
     },
     {
       "url": "downloads/larp-shared-009.part",
       "bytes": 16777216,
-      "sha256": "41f5e3a6f4df94735247236a96848d31cf855b377bfae8d05e57b519231022c2"
+      "sha256": "2847e7935840dcaeed6aa8cf8548fcb0b09ca90f6be95ee51a08ec48abd9c7ee"
     },
     {
       "url": "downloads/larp-shared-010.part",
       "bytes": 16777216,
-      "sha256": "f6fba811ff1d3952869eab9d387b38d30fa9a797bce9b4b6650adfbd065631e1"
+      "sha256": "bb87ba709c2d5e2ee21d9471355886ce911a4ca60e088844203e0099262fb8f8"
     },
     {
       "url": "downloads/larp-shared-011.part",
       "bytes": 16777216,
-      "sha256": "a1db430676cb2c36dbc80793e3d2fd0c08d48f4c88212646d51a93e8f51bbcba"
+      "sha256": "97ab42f2099b6a23059f5deca3d1692048e101f02f53706fd38b73a0ab471ace"
     },
     {
       "url": "downloads/larp-shared-012.part",
       "bytes": 16777216,
-      "sha256": "659f08da4c808e579d0731494486b95781aab533072933c8addfe43188aa4796"
+      "sha256": "2257395c0fdd9affbd9fa8b0f310e08554cf9423201a0d300f8f6abfa196dcfd"
     },
     {
       "url": "downloads/larp-shared-013.part",
       "bytes": 16777216,
-      "sha256": "dfed55081cbf6c9992372b2b91e95fa2cc01d07657d9b2950866614a96ac6e5d"
+      "sha256": "e4410554ba7ead7a1919aad365a3a1083e4b78e40949c50d279c8599377f881a"
     },
     {
       "url": "downloads/larp-shared-014.part",
       "bytes": 16777216,
-      "sha256": "1bd7415df440e87377371d98838d60a4a3e549c44ccb3b938cd43c0b6e901494"
+      "sha256": "348c3e186eaeae2c92f088e510972f5d6d7561861b870d498291a42fb0c9218e"
     },
     {
       "url": "downloads/larp-shared-015.part",
-      "bytes": 423218,
-      "sha256": "9e53db18130076a55e4c873b9a14f5b95be8141135906fbb5da0562df7be7f8d"
+      "bytes": 437088,
+      "sha256": "e2eb4d2f7b1df3409d0027467cac2c68f89c1ef20e0d40255fc0c61e95945ba1"
     }
   ],
   "texturePacks": 17,
